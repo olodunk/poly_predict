@@ -1,0 +1,8 @@
+{
+  "lr": 0.00438181419972963,
+  "hidden_dim": 512,
+  "num_blocks": 3,
+  "best_val_loss": 14.93942094286718,
+  "n_trials": 50,
+  "n_folds": 3
+}
