@@ -1,8 +1,13 @@
 {
-  "lr": 0.00438181419972963,
-  "hidden_dim": 512,
-  "num_blocks": 3,
-  "best_val_loss": 14.93942094286718,
+  "lr": 0.0010364203390910106,
+  "hidden_dim": 1024,
+  "dropout": 0.12392377001080067,
+  "best_val_loss": 0.09273670233993066,
   "n_trials": 50,
-  "n_folds": 3
+  "n_folds": 3,
+  "batch_size": 1024,
+  "num_epochs": 30,
+  "feature_scaler": "c:\\Users\\Dennis\\Desktop\\Poly\\feature_scaler.pkl",
+  "target_scaler": "c:\\Users\\Dennis\\Desktop\\Poly\\target_scaler.pkl",
+  "timestamp": "2026-02-05T20:40:35.482545"
 }
